@@ -10,8 +10,8 @@
 <body>
 
     <div class="container">
-        <h1>MedBridge</h1>
-        <h3>Select Language</h3>
+        <h1>🏥 MedBridge</h1>
+        <p>Select Language</p>
 
         <select id="language">
         <option value="en">English</option>
@@ -19,6 +19,8 @@
         <option value="ta">Tamil</option>
         <option value="te">Telugu</option>
         <option value="bn">Bengali</option>
+        <option value="kn">Kannada</option>
+        <option value="kok">Konkani</option>
     </select>
 
         <button onclick="goToForm()">Continue</button>
@@ -26,8 +28,7 @@
 
     <script>
         function goToForm() {
-            const lang = document.getElementById("language").value;
-            localStorage.setItem("lang", lang);
+            localStorage.setItem("lang", document.getElementById("language").value);
             window.location.href = "form.html";
         }
     </script>
