@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>MedBridge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>MedBridge</h1>
+        <h3>Select Language</h3>
+
+        <select id="language">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="ta">Tamil</option>
+        <option value="te">Telugu</option>
+        <option value="bn">Bengali</option>
+    </select>
+
+        <button onclick="goToForm()">Continue</button>
+    </div>
+
+    <script>
+        function goToForm() {
+            const lang = document.getElementById("language").value;
+            localStorage.setItem("lang", lang);
+            window.location.href = "form.html";
+        }
+    </script>
+
+</body>
+
+</html>
